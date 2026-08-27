@@ -1,8 +1,10 @@
+import TiltCard from './TiltCard.jsx';
+
 const PLACEHOLDERS = ['{{first_name}}', '{{last_name}}', '{{company}}', '{{email}}'];
 
 export default function TemplateSection({ subject, body, onSubjectChange, onBodyChange }) {
   return (
-    <section className="card">
+    <TiltCard className="card">
       <h2>1. Email Template</h2>
 
       <label className="field">
@@ -33,6 +35,6 @@ export default function TemplateSection({ subject, body, onSubjectChange, onBody
           </code>
         ))}
       </div>
-    </section>
+    </TiltCard>
   );
 }

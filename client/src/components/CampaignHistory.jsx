@@ -1,15 +1,18 @@
+import TiltCard from './TiltCard.jsx';
+import GlowButton from './GlowButton.jsx';
+
 function formatDate(iso) {
   return new Date(iso).toLocaleString();
 }
 
 export default function CampaignHistory({ campaigns, loading, onRefresh }) {
   return (
-    <section className="card">
+    <TiltCard className="card">
       <div className="history-header">
         <h2>4. Campaign History</h2>
-        <button className="btn-secondary" onClick={onRefresh}>
+        <GlowButton variant="ghost" className="glow-btn-small" onClick={onRefresh}>
           Refresh
-        </button>
+        </GlowButton>
       </div>
 
       {loading && <p>Loading...</p>}
@@ -45,6 +48,6 @@ export default function CampaignHistory({ campaigns, loading, onRefresh }) {
           </table>
         </div>
       )}
-    </section>
+    </TiltCard>
   );
 }

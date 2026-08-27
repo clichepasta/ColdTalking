@@ -1,6 +1,8 @@
+import TiltCard from './TiltCard.jsx';
+
 export default function RecipientSection({ rawText, onChange, parsed }) {
   return (
-    <section className="card">
+    <TiltCard className="card">
       <h2>2. Recipient List</h2>
 
       <label className="field">
@@ -23,6 +25,6 @@ export default function RecipientSection({ rawText, onChange, parsed }) {
         <span className="stat stat-invalid">Invalid: {parsed.invalidCount}</span>
         <span className="stat stat-duplicate">Duplicates: {parsed.duplicateCount}</span>
       </div>
-    </section>
+    </TiltCard>
   );
 }

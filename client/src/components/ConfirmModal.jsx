@@ -1,3 +1,5 @@
+import GlowButton from './GlowButton.jsx';
+
 export default function ConfirmModal({ recipientCount, subject, onConfirm, onCancel }) {
   return (
     <div className="modal-backdrop" onClick={onCancel}>
@@ -10,12 +12,12 @@ export default function ConfirmModal({ recipientCount, subject, onConfirm, onCan
         <p className="modal-subject">&ldquo;{subject}&rdquo;</p>
         <p className="hint">This cannot be undone. Emails are sent one at a time.</p>
         <div className="modal-actions">
-          <button className="btn-secondary" onClick={onCancel}>
+          <GlowButton variant="ghost" onClick={onCancel}>
             Cancel
-          </button>
-          <button className="btn-primary" onClick={onConfirm}>
+          </GlowButton>
+          <GlowButton variant="primary" onClick={onConfirm}>
             Yes, send {recipientCount} emails
-          </button>
+          </GlowButton>
         </div>
       </div>
     </div>

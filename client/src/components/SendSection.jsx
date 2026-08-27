@@ -1,5 +1,6 @@
 import ProgressPanel from './ProgressPanel.jsx';
 import GlowButton from './GlowButton.jsx';
+import TiltCard from './TiltCard.jsx';
 
 export default function SendSection({
   validCount,
@@ -13,7 +14,7 @@ export default function SendSection({
   progress,
 }) {
   return (
-    <section className="card">
+    <TiltCard className="card">
       <h2>3. Send</h2>
 
       <p className="recipient-count">
@@ -27,9 +28,9 @@ export default function SendSection({
           value={testEmail}
           onChange={(e) => onTestEmailChange(e.target.value)}
         />
-        <button className="btn-secondary" onClick={onSendTest} disabled={testSending}>
+        <GlowButton variant="ghost" className="glow-btn-small" onClick={onSendTest} disabled={testSending}>
           {testSending ? 'Sending...' : 'Send Test Email'}
-        </button>
+        </GlowButton>
       </div>
       {testResult && (
         <div className={testResult.ok ? 'feedback-success' : 'feedback-error'}>
@@ -44,6 +45,6 @@ export default function SendSection({
       </div>
 
       <ProgressPanel progress={progress} />
-    </section>
+    </TiltCard>
   );
 }

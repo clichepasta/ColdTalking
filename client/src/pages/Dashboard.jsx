@@ -1,10 +1,10 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { Link } from 'react-router-dom';
 import TemplateSection from '../components/TemplateSection.jsx';
 import RecipientSection from '../components/RecipientSection.jsx';
 import SendSection from '../components/SendSection.jsx';
 import ConfirmModal from '../components/ConfirmModal.jsx';
 import CampaignHistory from '../components/CampaignHistory.jsx';
+import GlowButton from '../components/GlowButton.jsx';
 import { parseRecipients } from '../recipients.js';
 import { api } from '../api.js';
 
@@ -122,9 +122,9 @@ export default function Dashboard() {
   return (
     <div className="app">
       <header className="app-header">
-        <Link to="/" className="back-link">
+        <GlowButton to="/" variant="ghost" className="glow-btn-small">
           ← ColdTalking
-        </Link>
+        </GlowButton>
         <p className="hint">Simple cold-email campaign sender</p>
       </header>
 
