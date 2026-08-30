@@ -15,7 +15,10 @@ export default function SendSection({
 }) {
   return (
     <TiltCard className="card">
-      <h2>3. Send</h2>
+      <div className="card-header">
+        <span className="card-number">03</span>
+        <h2>Send</h2>
+      </div>
 
       <p className="recipient-count">
         Ready to send to <strong>{validCount}</strong> recipient{validCount === 1 ? '' : 's'}

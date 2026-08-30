@@ -3,7 +3,10 @@ import TiltCard from './TiltCard.jsx';
 export default function RecipientSection({ rawText, onChange, parsed }) {
   return (
     <TiltCard className="card">
-      <h2>2. Recipient List</h2>
+      <div className="card-header">
+        <span className="card-number">02</span>
+        <h2>Recipient List</h2>
+      </div>
 
       <label className="field">
         <span>Paste recipients, one per line</span>

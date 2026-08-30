@@ -9,7 +9,10 @@ export default function CampaignHistory({ campaigns, loading, onRefresh }) {
   return (
     <TiltCard className="card">
       <div className="history-header">
-        <h2>4. Campaign History</h2>
+        <div className="card-header" style={{ marginBottom: 0 }}>
+          <span className="card-number">04</span>
+          <h2>Campaign History</h2>
+        </div>
         <GlowButton variant="ghost" className="glow-btn-small" onClick={onRefresh}>
           Refresh
         </GlowButton>

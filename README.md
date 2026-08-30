@@ -136,9 +136,6 @@ Dashboard** (or go straight to `/app`) to reach the sending tool.
 5. Every campaign — and every individual recipient's result — is saved and
    shows up in **Campaign History** below.
 
-Every outgoing email also gets a plain unsubscribe footer appended
-automatically.
-
 ## Deploying the frontend to Vercel
 
 Only `client/` is deployable to Vercel as-is — it's a static Vite build.

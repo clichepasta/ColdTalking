@@ -114,7 +114,7 @@ export default function Landing() {
         <TiltCard className="feature-card">
           <span className="feature-icon">◷</span>
           <h3>Send safely</h3>
-          <p>One email at a time, a configurable delay between sends, and an unsubscribe footer on every message.</p>
+          <p>One email at a time, with a configurable delay between sends so nothing goes out in a burst.</p>
         </TiltCard>
         <TiltCard className="feature-card">
           <span className="feature-icon">▤</span>

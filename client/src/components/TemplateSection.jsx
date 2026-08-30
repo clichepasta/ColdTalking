@@ -5,7 +5,10 @@ const PLACEHOLDERS = ['{{first_name}}', '{{last_name}}', '{{company}}', '{{email
 export default function TemplateSection({ subject, body, onSubjectChange, onBodyChange }) {
   return (
     <TiltCard className="card">
-      <h2>1. Email Template</h2>
+      <div className="card-header">
+        <span className="card-number">01</span>
+        <h2>Email Template</h2>
+      </div>
 
       <label className="field">
         <span>Subject</span>

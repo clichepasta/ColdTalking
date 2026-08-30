@@ -32,19 +32,6 @@ function textToHtml(text) {
   return escapeHtml(text).replace(/\n/g, '<br>');
 }
 
-function withUnsubscribeFooter(html) {
-  const footer = `
-    <hr style="margin-top:24px;border:none;border-top:1px solid #ddd;" />
-    <p style="font-size:12px;color:#888;">
-      You are receiving this email as part of an outreach campaign.
-      If you'd like to stop receiving emails like this, reply with "unsubscribe".
-      <br />
-      <a href="#unsubscribe" style="color:#888;">Unsubscribe</a>
-    </p>
-  `;
-  return `${html}${footer}`;
-}
-
 async function sendEmail({ to, subject, body }) {
   const fromName = process.env.SMTP_FROM_NAME || '';
   const fromEmail = process.env.SMTP_FROM_EMAIL;
@@ -53,7 +40,7 @@ async function sendEmail({ to, subject, body }) {
     from: fromName ? `"${fromName}" <${fromEmail}>` : fromEmail,
     to,
     subject,
-    html: withUnsubscribeFooter(textToHtml(body)),
+    html: textToHtml(body),
   });
 }
 

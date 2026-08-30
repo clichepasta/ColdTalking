@@ -6,8 +6,9 @@
   --accent-violet: #7a6cf7;
   --accent-gold: #e0a94b;
   --accent-gold-dark: #a9832f;
+  --accent-gold-pale: #d8c9a3;
   --muted: #6a6480;
-  --border: rgba(36, 31, 58, 0.12);
+  --border: rgba(36, 31, 58, 0.08);
 }
 
 * {
@@ -47,15 +48,31 @@ body {
   background: var(--paper-card);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 24px;
+  padding: 26px;
   margin-bottom: 20px;
-  box-shadow: 0 10px 24px rgba(36, 31, 58, 0.06);
+  box-shadow: 0 8px 20px rgba(36, 31, 58, 0.045);
 }
 
 .card h2 {
-  margin-top: 0;
-  font-size: 18px;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   color: var(--ink);
+}
+
+.card-header {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.card-number {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--accent-gold-pale);
+  line-height: 1;
 }
 
 .field {
@@ -210,6 +227,7 @@ button:disabled {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-bottom: 20px;
 }
 
 .table-wrap {
@@ -452,7 +470,7 @@ th {
 .landing-index-n {
   font-size: 24px;
   font-weight: 800;
-  color: #d8c9a3;
+  color: var(--accent-gold-pale);
   line-height: 1.2;
 }
 
@@ -475,12 +493,6 @@ th {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
-}
-
-.tilt-card {
-  transition: transform 0.2s ease-out;
-  transform-style: preserve-3d;
-  will-change: transform;
 }
 
 .feature-card {
