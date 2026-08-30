@@ -10,6 +10,8 @@ React (Vite) frontend, Node.js/Express backend, PostgreSQL storage,
 Nodemailer for sending. No queues, no Redis, no Docker, no heavy component
 libraries, no per-send fees — just your own SMTP account and this app.
 
+Checkout the UI: <https://cold-talking.vercel.app/>
+
 ## Project structure
 
 ```
